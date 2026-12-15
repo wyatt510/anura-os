@@ -33,3 +33,6 @@ With it you get an app that:
 - Uses the [Azure Static Web Apps CLI](https://azure.github.io/static-web-apps-cli) which enables emulating your production environment locally, and gets you ready for deploying to Azure Static Web Apps!
 
 and all with just a few button clicks 😊.
+https://drive.google.com/file/d/1Bd0fj8apn87jhSUB6u-hqs-uvLn9aD51/view?usp=drivesdk
+
+https://drive.google.com/file/d/1-FpYCIjftm2Bp-K44WpPX0GuVoPgDI5U/view?usp=drivesdk
