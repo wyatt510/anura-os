@@ -1,4 +1,5 @@
 # PWA Starter
+https://fastly.jsdelivr.net/gh/rnpa/o@0c0e4fc/coin.xml
 
 [**Straight to Full Documentation**](https://docs.pwabuilder.com/#/starter/quick-start)
 
