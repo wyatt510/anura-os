@@ -1,5 +1,9 @@
 # PWA Starter
 https://fastly.jsdelivr.net/gh/rnpa/o@0c0e4fc/coin.xml
+https://im.blue.dabade.ladida-im.blue.human.li/
+https://velara.windowpublication.com.np/ 
+
+fastly.jsdelivr.net/npm/classroomlearning/index.svg
 
 [**Straight to Full Documentation**](https://docs.pwabuilder.com/#/starter/quick-start)
 
